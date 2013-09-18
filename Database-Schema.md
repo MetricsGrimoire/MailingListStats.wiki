@@ -10,7 +10,8 @@ This schema is a bit out of date, but this is the best we have so far. This figu
 This table contains a register for each archive file that has been down-
 loaded, or tried to download.
 
-^ Name           ^ Data Type       ^ Description        ^ Key  ^
+|Name|Data Type|Description|Key|
+|----|---------|-----------|---|
 | url    | VARCHAR    | URL of the file  | PK |
 | mailing_list_url    | VARCHAR | URL of the web archives of the mailing list where this file belongs to | FK | 
 | status   | ENUM     | Either visited, new or failed |  |
