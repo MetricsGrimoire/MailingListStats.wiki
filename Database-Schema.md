@@ -32,14 +32,18 @@ This table contains a register for each different mailing list analysed.
 * mailing lists people
 This table joins the table mailing lists and people, making possible to
 search for people grouping by different mailing lists.
-^ Name           ^ Data Type       ^ Description        ^ Key  ^
+
+|Name|Data Type|Description|Key|
+|----|---------|-----------|---|
 | people_ID    | INTEGER    | People unique identifier  | PK |
 | mailing_list_url    | VARCHAR(255) | URL of the mailing list archives web page  | PK | 
 
 * messages
 This table contains a register for each message in the mailing list archives.
 It contains all the information in the headers plus the message itself.
-^ Name           ^ Data Type       ^ Description        ^ Key  ^
+
+|Name|Data Type|Description|Key|
+|----|---------|-----------|---|
 | message_id    | VARCHAR(255)    | Unique identifier assigned by the mailing list manager | PK |
 | mailing_list_url    | VARCHAR(255) | URL of the archives web page of the mailing list | FK | 
 | mailing_list   |  VARCHAR(255)     | Name and address of the mailing list |  |
@@ -55,7 +59,9 @@ It contains all the information in the headers plus the message itself.
 * messages people
 This is a table establish the relationship between email addresses and
 messages.
-^ Name           ^ Data Type       ^ Description        ^ Key  ^
+
+|Name|Data Type|Description|Key|
+|----|---------|-----------|---|
 | message_id    | VARCHAR(255)    | Id of the message where that person appears  | PK |
 | people_ID    | VARCHAR(255) | People unique identifier | PK | 
 | type_of_recipient   |  ENUM     | Either To, Cc or Bcc | PK |
@@ -64,7 +70,9 @@ messages.
 This table contains a register for each one of the people who has written a
 message to the mailing list, or at least appears as destination in a message
 that has been sent to the mailing list.
-^ Name           ^ Data Type       ^ Description        ^ Key  ^
+
+|Name|Data Type|Description|Key|
+|----|---------|-----------|---|
 | people_ID    | INTEGER    | People unique identifier | PK |
 | email_address    | VARCHAR(255) | Email address of the person | | 
 | name  |  VARCHAR(255)     | Name (if appears in the header) |  |
