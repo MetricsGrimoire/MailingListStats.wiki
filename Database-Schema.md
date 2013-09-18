@@ -20,7 +20,9 @@ loaded, or tried to download.
 
 * mailing lists
 This table contains a register for each different mailing list analysed.
-^ Name           ^ Data Type       ^ Description        ^ Key  ^
+
+|Name|Data Type|Description|Key|
+|----|---------|-----------|---|
 | mailing_list_url    | VARCHAR(255)    | URL of the archives web page  | PK |
 | mailing_list_name    | VARCHAR(255) |  Name of the mailing list, as it appears in the headers of the messages |  | 
 | project_name   |  VARCHAR(255)     | Name of the software project were this list belongs to. Taken from the email address of the mailing list |  |
