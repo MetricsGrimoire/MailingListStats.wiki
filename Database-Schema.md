@@ -1,7 +1,6 @@
 ### Details per table
 
-**compressed_files**: This table contains a register for each archive file that has been down-
-loaded, or tried to download.
+**compressed_files**: This table contains a register for each archive file that has been downloaded, or tried to download.
 
 |Name|Data Type|Description|Key|
 |----|---------|-----------|---|
