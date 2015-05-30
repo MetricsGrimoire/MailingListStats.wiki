@@ -23,9 +23,9 @@ LIMIT 100
 
 ### Top 100 messages of all time (most replied to threads)
 ```
-SELECT subject, monthname(first_date), COUNT(*) as total
+SELECT subject, year(first_date), COUNT(*) as total
 FROM messages 
-GROUP BY subject, month(first_date) 
+GROUP BY subject, year(first_date) 
 ORDER by total DESC
 LIMIT 100
 ```
