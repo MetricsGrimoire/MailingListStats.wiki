@@ -23,9 +23,9 @@ LIMIT 100
 
 ### Top 100 messages of all time (most replied to threads)
 ```
-SELECT subject, year(first_date), COUNT(*) as total
+SELECT subject, YEAR(first_date), COUNT(*) as total
 FROM messages 
-GROUP BY subject, year(first_date) 
+GROUP BY subject, YEAR(first_date) 
 ORDER by total DESC
 LIMIT 100
 ```
@@ -33,4 +33,13 @@ LIMIT 100
 ### Total number of messages
 ```
 SELECT COUNT(*) FROM messages;
+```
+
+### Total number of messages per month from a specific person
+```
+SELECT messages_people.email_address, YEAR(messages.first_date), MONTHNAME(messages.first_date), COUNT(*) 
+FROM messages, messages_people 
+WHERE messages_people.email_address='example@example.com' 
+AND messages.message_id=messages_people.message_id 
+GROUP BY YEAR(messages.first_date), MONTH(messages.first_date);
 ```
