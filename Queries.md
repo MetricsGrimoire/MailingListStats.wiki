@@ -43,3 +43,7 @@ WHERE messages_people.email_address='example@example.com'
 AND messages.message_id=messages_people.message_id 
 GROUP BY YEAR(messages.first_date), MONTH(messages.first_date);
 ```
+
+### Additional Resources
+
+* Dave Neary also wrote some more [advanced queries](http://projects.libresoft.es/projects/mlstats/wiki/Queries/1) - note that these are a bit older and might need to be updated. 
